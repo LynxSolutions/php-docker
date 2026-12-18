@@ -1,6 +1,6 @@
 {
     "8.2": {
-        "version": "8.2.36",
+        "version": "8.2.37",
         "latest": false,
         "variants": [
             "fpm-alpine",
